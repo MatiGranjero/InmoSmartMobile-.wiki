@@ -18,7 +18,6 @@ El sistema permitirá a los usuarios acceder desde dispositivos móviles a funci
 - Visualización del detalle de una propiedad.
 - Consulta de información, imágenes, precio, requisitos y ubicación.
 - Postulación a propiedades.
-- Envío de documentación cuando corresponda.
 - Consulta de información institucional.
 - Acceso a un formulario de contacto.
 
